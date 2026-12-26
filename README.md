@@ -1,7 +1,8 @@
 # Aether Isles — Star Shard Explorer
 
-[![make.fun bounty](https://img.shields.io/badge/make.fun-bounty_entry-000000)](https://make.fun/bounty/best-open-world-game-20261224-0000)
-[![make.fun profile](https://img.shields.io/badge/make.fun-%40peng--deng-000000)](https://make.fun/profile/peng-deng)
+[![make.fun bounty](https://make.fun/badge/best-open-world-game-20261224-0000.svg)](https://make.fun/bounty/best-open-world-game-20261224-0000)
+![rank](https://make.fun/badge/best-open-world-game-20261224-0000/pengdeng2026/sky-island-explorer/rank.svg)
+![reward](https://make.fun/badge/best-open-world-game-20261224-0000/pengdeng2026/sky-island-explorer/reward.svg)
 
 Built for the [make.fun](https://make.fun) open world game bounty by [@peng-deng](https://make.fun/profile/peng-deng).
 
