@@ -1,5 +1,10 @@
 # Aether Isles — Star Shard Explorer
 
+[![make.fun bounty](https://img.shields.io/badge/make.fun-bounty_entry-000000)](https://make.fun/bounty/best-open-world-game-20261224-0000)
+[![make.fun profile](https://img.shields.io/badge/make.fun-%40peng--deng-000000)](https://make.fun/profile/peng-deng)
+
+Built for the [make.fun](https://make.fun) open world game bounty by [@peng-deng](https://make.fun/profile/peng-deng).
+
 An original open-world sky-island adventure in a **single self-contained HTML file**.
 No build step, no dependencies, no external assets — open `index.html` in any modern
 desktop or mobile browser (including straight from `file://`, fully offline) and play.
